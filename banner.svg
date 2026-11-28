@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Avender</title>
+  <desc id="desc">Software Developer and Computer Science Student. Dark blue banner with turquoise and violet accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101b30"/>
+      <stop offset="1" stop-color="#182443"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#c4d4ff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <circle cx="1090" cy="65" r="200" fill="none" stroke="#a78bfa" stroke-opacity=".12"/>
+  <circle cx="1090" cy="65" r="145" fill="none" stroke="#5eead4" stroke-opacity=".15"/>
+  <path d="M64 74H128" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <text x="62" y="163" fill="#f1f5f9" font-family="Segoe UI,Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-2">Avender<tspan fill="#5eead4">.</tspan></text>
+  <text x="66" y="210" fill="#bbc9df" font-family="Segoe UI,Arial,sans-serif" font-size="23">Software Developer · Computer Science Student</text>
+  <text x="66" y="264" fill="#7dd3fc" font-family="Consolas,monospace" font-size="16" letter-spacing="2">C / C++ / JAVA / PYTHON</text>
+  <text x="935" y="201" fill="url(#accent)" font-family="Consolas,monospace" font-size="96" font-weight="700" opacity=".8">&lt;/&gt;</text>
+</svg>
