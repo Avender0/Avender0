@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Avender0 — Software Developer · Computer Science Student" width="100%" />
+  <img src="assets/banner.svg" alt="Avender — Software Developer · Computer Science Student" width="100%" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ### About me
 
-Hi, I'm **Avender0** 👋
+Hi, I'm **Avender** 👋
 
 I'm a computer science student in a dual study program, combining academic studies with hands-on experience as a software developer at an industrial company. My focus is application development.
 
